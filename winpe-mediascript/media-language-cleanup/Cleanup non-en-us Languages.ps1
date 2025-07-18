@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Removes non-English language folders from WinPE boot media to reduce size.
+    Removes non-English US language folders from WinPE boot media to reduce size.
 
 .DESCRIPTION
     This script removes all language folders except for en-us from the WinPE boot media
